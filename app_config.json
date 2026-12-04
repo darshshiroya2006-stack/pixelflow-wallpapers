@@ -1,0 +1,8 @@
+{
+  "latest_version_code": 1,
+  "min_supported_version_code": 1,
+  "force_update": false,
+  "update_title": "New Update Available",
+  "update_message": "A new version of PixelFlow is available. Update now to get the latest features and improvements.",
+  "apk_download_url": ""
+}
